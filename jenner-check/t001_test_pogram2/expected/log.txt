@@ -1,0 +1,19 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          DATA TEMP;
+4          INPUT ID $ NAME $ SALARY DEPARTMENT $;
+5          comm = SALARY*0.25;
+6          LABEL ID = 'Employee ID' comm = 'COMMISION';
+7          DATALINES;
+16         ;
+17         RUN;
+NOTE: DATA WORK.TEMP
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.TEMP has 8 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+
