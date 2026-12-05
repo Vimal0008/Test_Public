@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_test_pogram2",
+  "source_file": "test_pogram2.sas",
+  "source_blob_sha": "134c77c92a194987f7e22a386cd9aea999926a40",
+  "source_commit": "b889a004776bd64cddd196745bb193ad918cd122",
+  "notes": "Employee DATA step with DATALINES and a LABEL, run byte-identical; autoexec only caps obs."
+}
